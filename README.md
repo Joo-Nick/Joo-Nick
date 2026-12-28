@@ -1,19 +1,25 @@
-<a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=Joo-Nick&utm_content=farm">
-<img
-  src="https://render.gitanimals.org/farms/Joo-Nick"
-  width="600"
-  height="300"
-/>
-</a>
+<p align="center">
+  <img src="./profile-banner.jpg" alt="달빛이 비치는 도시와 조용한 개발 작업실의 픽셀 아트" width="100%" />
+</p>
 
-<h3 align="center">✨ Tech Stack ✨</h3>
-<div align="center">
-  <img src="https://img.shields.io/badge/react-20232a.svg?style=for-the-badge&logo=react&logoColor=61DAFB" />&nbsp
-  <img src="https://img.shields.io/badge/javascript-F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=20232a" />&nbsp
-  <img src="https://img.shields.io/badge/html5-E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" />&nbsp
-</div>
-<div align="center">
-  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" />&nbsp
-  <img src="https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white" />&nbsp
-  <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" />&nbsp
-</div>
+<h2 align="center">JoonIk Seo · 서준익</h2>
+<p align="center">누구나 편하게 사용할 수 있는 서비스를 만드는 프론트엔드 개발자입니다.</p>
+
+<p align="center">
+  <a href="https://app.notion.com/p/406f988651eb81168941d3a3657c42c6">Portfolio</a> &nbsp;·&nbsp;
+  <a href="mailto:joon980923@naver.com">Email</a>
+</p>
+
+### Selected Work
+
+- **EASYPLUS** — 시각장애인을 위한 모바일 서비스. TalkBack 오발화를 공통 컴포넌트에서 개선해 60여 개 화면에 반영하고, 99개 화면의 Expo Router 마이그레이션을 주도했습니다.
+- **[활공제](https://chung-woon.vercel.app)** — 한국항공대학교 축제 웹. 약 1,000명의 가입자와 600장 규모의 티케팅을 운영하고, SSE 기반 실시간 투표·티켓 상태 갱신을 구현했습니다.
+- **Repowrap** — GitHub 활동을 바탕으로 포트폴리오를 생성하는 AI 서비스. Scoop AI 해커톤 우수상을 수상했습니다.
+
+### Open Source
+
+**react-native-screens** · [Issue #4819](https://github.com/software-mansion/react-native-screens/issues/4819)
+
+iOS VoiceOver의 초기 포커스 문제를 분석하고 최소 재현 프로젝트를 공개했습니다. 메인테이너의 재현 확인을 받은 뒤 순수 SwiftUI에서도 같은 현상을 확인해 Apple에 보고했습니다.
+
+[Reproduction](https://github.com/Joo-Nick/rn-ios-initial-accessibility-focus-repro) · [Maintainer response](https://github.com/software-mansion/react-native-screens/issues/4819#issuecomment-6147090152)
