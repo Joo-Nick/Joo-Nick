@@ -31,7 +31,6 @@
 
 ## Activity
 
-<p align="center">
-  <a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img width="54%" src="https://streak-stats.demolab.com?user=Joo-Nick&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak statistics" /></a>
+<p>
   <a href="https://www.gitanimals.org/en-US?utm_medium=image&amp;utm_source=Joo-Nick&amp;utm_content=farm"><img width="42.5%" src="https://render.gitanimals.org/farms/Joo-Nick" alt="My GitAnimals farm" /></a>
 </p>
